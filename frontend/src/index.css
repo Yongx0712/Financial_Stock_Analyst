@@ -1,0 +1,40 @@
+:root {
+  --bg-deep: #070a0f;
+  --bg-panel: #0f141c;
+  --bg-card: #131a24;
+  --border: rgba(212, 175, 55, 0.12);
+  --accent: #d4af37;
+  --accent-dim: #9a7b2c;
+  --text: #e8eaed;
+  --text-muted: #8b95a5;
+  --success: #34d399;
+  --danger: #f87171;
+  --glow: rgba(212, 175, 55, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Outfit", system-ui, sans-serif;
+  background: var(--bg-deep);
+  color: var(--text);
+  line-height: 1.55;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, var(--glow), transparent),
+    linear-gradient(180deg, #0a0e15 0%, var(--bg-deep) 40%);
+}
+
+button {
+  font-family: inherit;
+}

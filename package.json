@@ -1,0 +1,11 @@
+{
+  "name": "financial-stock-analyst",
+  "private": true,
+  "description": "根目录脚本：把 npm 命令转到 frontend（新手在根目录运行即可）",
+  "scripts": {
+    "setup": "npm install --prefix frontend",
+    "dev": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "preview": "npm run preview --prefix frontend"
+  }
+}

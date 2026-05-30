@@ -1,0 +1,16 @@
+encoding_model: cl100k_base
+llm:
+  api_key: ${LLM_API_KEY}
+  model: ${LLM_MODEL_NAME}
+  temperature: 0
+  base_url: ${LLM_BASE_URL}
+embedding:
+  api_key: ${LLM_API_KEY}
+  model: text-embedding-v3
+  base_url: ${LLM_BASE_URL}
+storage:
+  type: file
+  base_dir: ./graphrag_cache
+cache:
+  type: file
+  base_dir: ./graphrag_cache

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Node / 前端
+node_modules/
+frontend/dist/
+.npm-cache/
+.vite/
+
+# 数据与缓存
+graphrag_cache/
+*.db
+*.sqlite3
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
